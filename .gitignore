@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 备份与临时
+*.bak
+*.tmp
+*~
+
+# 个人化覆盖文件（用户安装后会自己产生，仓库不追踪）
+skill/personal-overrides.md
